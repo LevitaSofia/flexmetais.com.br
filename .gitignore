@@ -1,0 +1,5 @@
+# Configuração local do Claude Code (não faz parte do site)
+.claude/
+
+# Pasta de imagens duplicada/não referenciada pelo site (os arquivos reais estão em assets/)
+imagens/
